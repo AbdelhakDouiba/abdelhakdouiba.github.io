@@ -17,7 +17,7 @@ If you don't use MFA, you might wake up one day logged out, with no access to yo
 
 When malicious actors find a system hard to compromise, probably and very likely, they will try to get access through the system owners (administrators, devs, internal users…). They might try to compromise system owners' accounts and machines (both personal and professional); they might succeed in getting his/her passwords, but if MFA is already in place, attackers will never succeed in getting access **using only the passwords** (either to the system owner's personal or professional accounts).
 
-**MFA! MFA! MFA!**
+## MFA! MFA! MFA!
 
 There are a lot of options to implement MFA; the widely used option is a password plus a **One-Time-Password OTP** (usually six random digits) through SMS or emails. You must have the password, and on top of that, you have to provide the OTP (the one-time random digits) to gain access to the account (it is referred to as **2FA** because two authentication factors are used to authenticate).
 
